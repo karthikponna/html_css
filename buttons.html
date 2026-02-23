@@ -8,7 +8,17 @@
         border-radius: 2px;
         cursor: pointer;
         margin-right: 8px;
+        transition: opacity 0.15s;
     }
+
+    .subscribe-button:hover {
+        opacity: 0.8;
+    }
+
+    .subscribe-button:active {
+        opacity: 0.5;
+    }
+
     .join-button {
         background-color: white;
         border-color: rgb(41, 118, 211);
@@ -20,7 +30,19 @@
         border-radius: 2px;
         cursor: pointer;
         margin-right: 8px;
+        transition: background-color 1s,
+        color 1s
     }
+
+    .join-button:hover {
+        background-color:rgb(41, 118, 211) ;
+        color: white;
+    }
+
+    .join-button:active {
+        opacity: 0.6;
+    }
+
     .tweet-button {
         background-color: rgb(2, 158, 255);
         color: white;
@@ -31,6 +53,11 @@
         font-weight: bold;
         font-size: 10px;
         cursor: pointer;
+        transition: box-shadow 0.15s;
+    }
+
+    .tweet-button:hover {
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
     }
 </style>
 
